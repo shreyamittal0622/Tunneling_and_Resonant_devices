@@ -62,19 +62,19 @@ Above the barrier, reflection is still possible, and $T=1$ when $qb=n\pi$.
 
 **Potential barrier**
 
-<img src="results/01_potential_barrier.png" alt="Potential barrier" width="700">
+<img src="results/01_Nb_results/01_potential_barrier.png" alt="Potential barrier" width="700">
 
 *The 0.3 eV barrier spans 0 to 1 nm. The dashed line is the 0.1 eV electron, well below the top.*
 
 **T vs energy**
 
-<img src="results/01_T_vs_energy.png" alt="T vs energy" width="700">
+<img src="results/01_Nb_results/01_T_vs_energy.png" alt="T vs energy" width="700">
 
 *$T$ rises with energy. It is still below 1 at the barrier height (red line) and above it.*
 
 **T vs width**
 
-<img src="results/01_T_vs_width.png" alt="T vs width" width="700">
+<img src="results/01_Nb_results/01_T_vs_width.png" alt="T vs width" width="700">
 
 *$T$ falls steadily as the barrier widens, approaching an exponential decay for thick barriers.*
 
@@ -119,19 +119,19 @@ r=-\frac{M_{21}}{M_{22}},\quad t=\frac{\det M}{M_{22}},\quad R=|r|^2,\quad T=\fr
 
 **T R vs energy**
 
-<img src="results/02_T_R_vs_energy.png" alt="T R vs energy" width="700">
+<img src="results/02_Nb_results/02_T_R_vs_energy.png" alt="T R vs energy" width="700">
 
 *The two curves mirror each other because $R+T=1$. They cross near 0.045 eV.*
 
 **Probability conservation**
 
-<img src="results/02_probability_conservation.png" alt="Probability conservation" width="700">
+<img src="results/02_Nb_results/02_probability_conservation.png" alt="Probability conservation" width="700">
 
 *$R+T$ is flat at 1 to within rounding error, a numerical check on the solver.*
 
 **Double barrier T**
 
-<img src="results/02_double_barrier_T.png" alt="Double barrier T" width="700">
+<img src="results/02_Nb_results/02_double_barrier_T.png" alt="Double barrier T" width="700">
 
 *The sharp peak near 0.071 eV is the resonance. Away from it, transmission is strongly suppressed.*
 
@@ -157,13 +157,13 @@ This leading-order WKB omits the prefactor, which is about 3.56 for these parame
 
 **Exact, asymptotic and WKB**
 
-<img src="results/03_exact_asymptotic_wkb.png" alt="Exact, asymptotic and WKB" width="700">
+<img src="results/03_Nb_results/03_exact_asymptotic_wkb.png" alt="Exact, asymptotic and WKB" width="700">
 
 *On a log scale, exponential decay is a straight line. The asymptotic form joins the exact curve for wide barriers. WKB has the same slope but sits lower.*
 
 **TMM validation**
 
-<img src="results/03_tmm_validation.png" alt="TMM validation" width="700">
+<img src="results/03_Nb_results/03_tmm_validation.png" alt="TMM validation" width="700">
 
 *The transfer-matrix curve lies on top of the exact solution.*
 
@@ -193,25 +193,25 @@ J=\frac{e^3F^2}{8\pi h\phi}\exp\left(-\frac{8\pi\sqrt{2m^*}\,\phi^{3/2}}{3ehF}\r
 
 **Triangular barrier**
 
-<img src="results/04_triangular_barrier.png" alt="Triangular barrier" width="700">
+<img src="results/04_Nb_results/04_triangular_barrier.png" alt="Triangular barrier" width="700">
 
 *The field lowers the potential linearly from 3 eV to zero over 30 nm.*
 
 **T vs field**
 
-<img src="results/04_T_vs_field.png" alt="T vs field" width="700">
+<img src="results/04_Nb_results/04_T_vs_field.png" alt="T vs field" width="700">
 
 *On a linear scale, $T$ looks like zero until about $3.5\times10^8$ V/m and then shoots up.*
 
 **T vs barrier height**
 
-<img src="results/04_T_vs_barrier_height.png" alt="T vs barrier height" width="700">
+<img src="results/04_Nb_results/04_T_vs_barrier_height.png" alt="T vs barrier height" width="700">
 
 *Raising the barrier from 0.5 to 5 eV lowers $T$ by many tens of orders of magnitude.*
 
 **Current density**
 
-<img src="results/04_current_density.png" alt="Current density" width="700">
+<img src="results/04_Nb_results/04_current_density.png" alt="Current density" width="700">
 
 *The log scale shows the very steep rise of $J$ at low fields, flattening at high fields.*
 
@@ -245,13 +245,13 @@ M=I_{01}P(k_1,a)\,I_{12}P(k_2,b)\,I_{23}P(k_3,a)\,I_{34},\qquad T=\frac{1}{|M_{1
 
 **Potential profile**
 
-<img src="results/05_potential_profile.png" alt="Potential profile" width="700">
+<img src="results/05_Nb_results/05_potential_profile.png" alt="Potential profile" width="700">
 
 *Two 2 nm barriers surround the 5 nm well.*
 
 **Transmission spectrum**
 
-<img src="results/05_transmission_spectrum.png" alt="Transmission spectrum" width="700">
+<img src="results/05_Nb_results/05_transmission_spectrum.png" alt="Transmission spectrum" width="700">
 
 *The peak near 0.086 eV is the resonance. The rise near 0.3 eV comes from approaching the barrier top.*
 
@@ -298,19 +298,19 @@ The minimum is at the end of the voltage sweep, so it is not a true valley. The 
 
 **T at bias**
 
-<img src="results/06_T_at_bias.png" alt="T at bias" width="700">
+<img src="results/06_Nb_results/06_T_at_bias.png" alt="T at bias" width="700">
 
 *Increasing bias moves the peak to lower energy. By 0.25 V its centre is below zero and only the tail remains.*
 
 **I–V curve**
 
-<img src="results/06_iv_curve.png" alt="I–V curve" width="700">
+<img src="results/06_Nb_results/06_iv_curve.png" alt="I–V curve" width="700">
 
 *Current climbs sharply, stays on a broad plateau, then falls. The falling part is negative differential resistance.*
 
 **Differential conductance**
 
-<img src="results/06_differential_conductance.png" alt="Differential conductance" width="700">
+<img src="results/06_Nb_results/06_differential_conductance.png" alt="Differential conductance" width="700">
 
 *This is the slope of the I–V curve. The positive peak marks the steep rise and the negative dip marks the steepest fall.*
 
