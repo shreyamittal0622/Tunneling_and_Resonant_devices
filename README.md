@@ -314,8 +314,4 @@ The minimum is at the end of the voltage sweep, so it is not a true valley. The 
 
 *This is the slope of the I–V curve. The positive peak marks the steep rise and the negative dip marks the steepest fall.*
 
-## Limitations and next steps
 
-- No self-consistent electrostatics, scattering or finite temperature.
-- Connect notebook 6 to the computed $T(E,V)$ of the double barrier.
-- Notebook 3 lists decay-constant extraction and error analysis as aims; these are not yet implemented.
